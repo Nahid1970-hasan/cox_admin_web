@@ -1,0 +1,39 @@
+{
+  "name": "cox-s-web-solutions",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^5.18.0",
+    "@mui/x-date-pickers": "^6.20.2",
+    "@reduxjs/toolkit": "^2.11.2",
+    "axios": "^1.6.0",
+    "dayjs": "^1.11.20",
+    "formik": "^2.4.9",
+    "i18next": "^26.0.3",
+    "luxon": "^3.7.2",
+    "react": "^18.2.0",
+    "react-calendar": "^6.0.0",
+    "react-datepicker": "^9.1.0",
+    "react-datetime-picker": "^5.0.2",
+    "react-dom": "^18.2.0",
+    "react-i18next": "^17.0.2",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^6.21.0",
+    "react-toastify": "^9.1.0",
+    "recharts": "^3.8.0",
+    "styled-components": "^6.3.12",
+    "web-worker": "^1.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^4.5.0"
+  }
+}
