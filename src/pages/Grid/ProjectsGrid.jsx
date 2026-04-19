@@ -163,10 +163,10 @@ export const ProjectsGrid = () => {
       width: "200px",
     },
     { headerName: "Image URL", field: "img_url", type: "board", sortable: true, hide: true, width: "150px" },
-    { headerName: "Image file", field: "image_file", type: "board", sortable: true, hide: true, width: "150px" },
+    // { headerName: "Preview", field: "image_file", type: "board", sortable: true, hide: true, width: "150px" },
     {
       headerName: "Preview",
-      field: "image_preview",
+      field: "image_file",
       type: "image",
       sortable: false,
       width: "112px",
