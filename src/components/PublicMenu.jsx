@@ -10,11 +10,14 @@ export const PublicMenu = ({ item }) => {
     const subModRef = useRef(null);
     useOutsideClicker(subModRef, () => {setSubMod(false)});
  
+  if (!item) return null;
+  const toSafe = (v) => (typeof v === "string" && v.length > 0 ? v : "#");
+
   return (
     <>
     {
         !item?.sub_module ?
-        <li><NavLink to={item?.page_name} end>{item.module_name}</NavLink> </li>
+        <li><NavLink to={toSafe(item?.page_name)} end>{item?.module_name ?? ""}</NavLink> </li>
          :(<li>
              <div ref={subModRef}>
                      <a
@@ -23,7 +26,7 @@ export const PublicMenu = ({ item }) => {
                          setSubMod(!subMod)
                        )}
                      >
-                       {item.module_name}
+                       {item?.module_name ?? ""}
                      </a>
                      <Menu open={subMod}> 
                        {
@@ -34,11 +37,11 @@ export const PublicMenu = ({ item }) => {
                                setSubMod(!subMod)
                              )}
                            >
-                             <NavLink to={j.page_name}>
+                             <NavLink to={toSafe(j?.page_name)}>
                                <Typography
                                  textAlign={"left"}
                                >
-                                 {j.sub_module_name}
+                                 {j?.sub_module_name ?? ""}
                                </Typography>
                              </NavLink>
                            </MenuItem>

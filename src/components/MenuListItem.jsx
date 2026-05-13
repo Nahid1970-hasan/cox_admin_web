@@ -20,9 +20,11 @@ export const MenuListItem = ({ title, link, icon }) => {
     //         dispatch(loadPage({ title: pageTitle }));
     // }, [flag]);
 
+    const safeLink = typeof link === "string" && link.length > 0 ? link : "#";
+
     return (
         <li>
-            <NavLink to={link} end>
+            <NavLink to={safeLink} end>
                 {
                     !!icon &&
                     <span className="material-icons md-18">{icon}</span>
